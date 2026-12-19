@@ -1,9 +1,8 @@
-
 #include <iostream>
 
 int main()
 {
-    double RISE_LEVEL = 1.5;
+    const double RISE_LEVEL = 1.5;
 
     double YEAR_1 = 5;
     double YEAR_2 = 7;
