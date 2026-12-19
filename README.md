@@ -1,6 +1,6 @@
 # cis165-lab4
 # how to run
-To run `diamond` and `game_time.cpp`, download the files from the repository to your computer. Then, using onlinegdb.com, click on the "Upload File" at the top left of the programming window, and upload the file you downloaded. Set the language using the dropdown to C++ 17. Repeat for the other program you downloaded.
+To run `average.cpp` and `ocean_levels.cpp`, download the files from the repository to your computer. Then, using onlinegdb.com, click on the "Upload File" at the top left of the programming window, and upload the file you downloaded. Set the language using the dropdown to C++ 17, and click "Run" at the top to run the code. Repeat for the other program you downloaded.
 # plans for programs
 ## average.cpp
 1. Define the 5 numbers as constants
@@ -13,11 +13,12 @@ To run `diamond` and `game_time.cpp`, download the files from the repository to 
 4. Print all 3 variables with labels in a cout function
 # test runs
 ## average.cpp
-The average of 23, 32, 37, 24, and 33 should be 29.8, with the sum of the numbers being 149  
-Upon running the program the sum is displayed as 149 and the average is displayed as 29.8 as expected  
+The average of 28, 32, 37, 24, and 33 should be 30.8, with the sum of the numbers being 154  
+Upon running the program the sum is displayed as 154 and the average is displayed as 30.8 as expected  
 
 changed values to 1, 2, 3, 4, and 6. The sum is 16 and the average should be 3.2  
-upon running the program, it displays the sum as 16 and the average as 3.2 just as expected
+upon running the program, it displays the sum as 16 and the average as 3.2 just as expected  
+after both test runs, the program was restored to its original values.
 ## ocean_levels.cpp
 With a constant rise of 1.5 the ocean level should be these for the following years:  
 5. 7.5  
@@ -30,7 +31,7 @@ After running the program, 10.0, 14.0, and 20.0 were displayed which matches the
 # code explanations
 ## average.cpp
 1. Doubles should be used because finding the mean of a set of numbers often results in results with decimals, and using ints would result in inaccurate averages.
-2. The `sum` variable adds the 5 numbers together to get 149. 149 is then sent to an equation where a new variable `average` is equal to `sum / 5`.
+2. The `sum` variable adds the 5 numbers together to get 154. 154 is then sent to an equation where a new variable `average` is equal to `sum / 5`.
 3. We divide the sum instead of just the 5th number because to find to mean of a set of numbers you need to add them all together and then divide by the number of numbers in the set.
 ## oceanlevels.cpp
 1. The rise level is defined as 1.5, and the 3 year values are set to 5, 7, and 10. When calculating the rise for each year, the rise level is multiplied by the value of the year (5, 7 or 10).
