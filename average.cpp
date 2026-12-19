@@ -1,6 +1,6 @@
 #include <iostream>
 
-double NUM1 = 23;
+double NUM1 = 28;
 double NUM2 = 32;
 double NUM3 = 37;
 double NUM4 = 24;
